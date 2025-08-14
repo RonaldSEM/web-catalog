@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Arial' , sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: black;
+    color : white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar .logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+.nav-Links{
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+.nav-Links a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+.nav-Links a:hover{
+    color: rgb(23, 23, 219);
+}
+
+.burger{
+    display: none;
+    flex-direction: column;
+    gap: 0.3rem;
+    cursor: pointer;
+}
+
+.burger span{
+    width: 25px;
+    height: 3px;
+    background: white;
+}
+
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background: white;
+    color: black;
+    text-align: center;
+    padding: 2rem;    
+}
+
+.hero-section h1{
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-section p{
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.btnDescubrir{
+    background: black;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: background 0.3s, transform 0.3s;
+    box-shadow: 0.4px 6px rgb(0, 0, 0, 0,2);
+}
+
+.btnDescubrir :hover{
+    background: #333;
+    transform: translateY(-3px)
+}
+h1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 20vb;
+    background: white;
+    color: black;
+    text-align: center;
+}
+
+.imgStyle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Tarjeta principal */
+.card {
+  width: 200px;
+  height: 250px;
+  perspective: 1000px; /* Necesario para el efecto 3D */
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+/* Caras de la tarjeta */
+.card .front, .card .back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Frente de la tarjeta */
+.card .front {
+  background-color: #fff;
+}
+
+/* Parte trasera */
+.card .back {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  color: white;
+  transform: rotateY(180deg); /* Girada inicialmente */
+}
+
+/* Al pasar el mouse: gira la tarjeta */
+.card:hover {
+  transform: rotateY(180deg);
+}
